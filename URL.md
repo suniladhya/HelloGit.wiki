@@ -1,0 +1,1 @@
+[https://www.bloc.io/resources/git-checkpoint-workflow#before-each-checkpoint](Real Quick for Git Check Point)
